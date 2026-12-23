@@ -1,4 +1,4 @@
-# Phone Camera Motion (Blender add-on)
+# Phone-Camera-Motion-Blender-Add-on
 
 This add-on streams phone motion to the active Blender scene camera and can
 record the result as location and rotation keyframes.
